@@ -1,7 +1,118 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lazo</title>
-<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F4EFE7;
-font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#26221C;text-align:center}
-h1{color:#1F7A8C;font-size:34px;margin:0 0 8px}p{color:#6E675C;margin:0}</style></head>
-<body><div><h1>Lazo</h1><p>Less pet-care chaos. More time being present.<br>Coming soon.</p></div></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Everything is same-origin except the waitlist call to Supabase. The script is a
+     file, not inline, so there is no hash to keep in step (see confirmed/index.html). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src https://*.supabase.co; base-uri 'none'; form-action 'none'">
+<title>Lazo | Cats and dogs, made easy for humans</title>
+<meta name="description" content="Short notes on what they eat, how they communicate with you and what to watch out for.">
+<link rel="canonical" href="https://lazopet.co/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lazopet.co/">
+<meta property="og:title" content="Cats and dogs, made easy for humans.">
+<meta property="og:description" content="Short notes on what they eat, how they communicate with you and what to watch out for.">
+<meta property="og:image" content="https://lazopet.co/assets/home/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/home/favicon.png">
+<link rel="apple-touch-icon" href="/assets/home/touch-icon.png">
+<link rel="preload" href="/assets/fonts/playfair-600.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Playfair Display";src:url(/assets/fonts/playfair-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter.woff2) format("woff2");font-weight:400 600;font-display:swap}
+body{margin:0}
+img{height:auto}
+p{text-wrap:pretty}
+[hidden]{display:none!important}
+a{color:inherit}a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #F4A259;outline-offset:3px}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1C2B2F; background: #F4EFE7">
+<section style="background: #1F7A8C; color: #FFFFFF; padding: 24px max(20px, 6vw) clamp(56px, 7vw, 96px); overflow: hidden">
+<div style="max-width: 1160px; margin: 0 auto; ">
+<header style="display: flex; justify-content: space-between; align-items: center; gap: 16px"><img src="/assets/home/wordmark-reversed.webp" alt="Lazo" style="width: 104px; height: auto"><a href="#brands" style="padding: 12px 0; font-size: 16px; font-weight: 500">For brands</a></header>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 48px 64px; padding-top: clamp(36px, 5vw, 64px)">
+<div style="flex: 1 1 420px; min-width: 0; max-width: 600px; display: flex; flex-direction: column; gap: 24px">
+<h1 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(46px, 6.4vw, 82px); line-height: 1.03">Cats and dogs, <span style="color: #FFC48A">made easy for&nbsp;humans.</span></h1>
+<p style="margin: 0; max-width: 460px; font-size: 20px; line-height: 1.5">Short notes on what they eat, how they communicate with you and what to watch out for.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="https://www.instagram.com/lazopet.co/" style="display: inline-flex; align-items: center; justify-content: center; min-height: 54px; box-sizing: border-box; padding: 0 24px; border-radius: 10px; font-size: 17px; font-weight: 600; text-decoration: none; background: #F4A259; color: #3A2A1A">Follow on Instagram</a><a href="#note" style="display: inline-flex; align-items: center; justify-content: center; min-height: 54px; box-sizing: border-box; padding: 0 24px; border-radius: 10px; font-size: 17px; font-weight: 600; text-decoration: none; border: 1.5px solid #FFFFFF; color: #FFFFFF">See this week’s note</a></div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; max-width: 460px; position: relative; aspect-ratio: 1 / 1"><img width="640" height="800" src="/assets/notes/insurance-pays-you-1.webp" alt="Lazo Note: Pet insurance may not pay your vet." style="position: absolute; width: 56%; aspect-ratio: 4 / 5; border-radius: 12px; left: 2%; top: 4%; transform: rotate(-8deg)"><img width="640" height="800" src="/assets/notes/microchip-1.webp" alt="Lazo Note: Your pet’s microchip can’t find your pet." style="position: absolute; width: 56%; aspect-ratio: 4 / 5; border-radius: 12px; right: 1%; top: 9%; transform: rotate(7deg)"><img width="640" height="800" src="/assets/notes/litter-box-math-1.webp" alt="Lazo Note: One cat needs two litter boxes." style="position: absolute; width: 56%; aspect-ratio: 4 / 5; border-radius: 12px; left: 21%; top: 26%; transform: rotate(-1deg)"></div>
+</div></div>
+</section>
+<section id="note" style="background: #FCE3CB; padding: clamp(56px, 8vw, 104px) 0">
+<div style="padding: 0 max(20px, 6vw)"><div style="max-width: 1160px; margin: 0 auto; ">
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(36px, 5vw, 58px); line-height: 1.08; text-wrap: balance">Lazo Notes. <span id="note-topic" style="color: #B0530F">Start with dinner.</span></h2>
+<p style="margin: 14px 0 28px; font-size: 19px; line-height: 1.5">A new one every week. Here’s how this one starts.</p>
+</div></div>
+<div tabindex="0" role="region" id="note-slides" aria-label="The first slides of this week’s Lazo Note" style="display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x proximity; padding: 4px max(20px, 6vw) 18px; scroll-padding-left: max(20px, 6vw)">
+<img width="640" height="800" src="/assets/notes/with-beef-1.webp" alt="The can says beef. It might be 3%. One little word gives it away." style="box-shadow: 0 0 0 1px rgba(28, 43, 47, 0.1); flex: none; width: clamp(250px, 24vw, 300px); height: auto; aspect-ratio: 4 / 5; border-radius: 10px; scroll-snap-align: start">
+<img width="640" height="800" src="/assets/notes/with-beef-2.webp" alt="The clue is the word next to “beef.”" style="box-shadow: 0 0 0 1px rgba(28, 43, 47, 0.1); flex: none; width: clamp(250px, 24vw, 300px); height: auto; aspect-ratio: 4 / 5; border-radius: 10px; scroll-snap-align: start">
+<img width="640" height="800" src="/assets/notes/with-beef-3.webp" alt="If it says “Beef for Dogs” 95% beef or more, not counting water." style="box-shadow: 0 0 0 1px rgba(28, 43, 47, 0.1); flex: none; width: clamp(250px, 24vw, 300px); height: auto; aspect-ratio: 4 / 5; border-radius: 10px; scroll-snap-align: start">
+<a href="https://www.instagram.com/lazopet.co/" style="flex: none; box-sizing: border-box; width: clamp(250px, 24vw, 300px); height: auto; aspect-ratio: 4 / 5; padding: 24px; border-radius: 10px; scroll-snap-align: start; background: #F4A259; color: #3A2A1A; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between"><span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: 34px; line-height: 1.12"><span id="more-title">The rest is on Instagram.</span></span><span style="font-size: 18px; font-weight: 600"><span id="more-link">Keep reading →</span></span></a>
+</div>
+<div style="padding: 0 max(20px, 6vw)"><div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; font-size: 16px"><span style="padding: 10px 0">Sources</span><span id="note-sources" style="display: flex; flex-wrap: wrap; gap: 0 22px"><a href="https://www.aafco.org/wp-content/uploads/2023/04/9._FINAL_PFC_MBRC_for_Pet_Food_and_Specialty_Pet_Food.pdf" style="padding: 10px 0">AAFCO Model Pet Food Regulations, PF3</a>
+<a href="https://pubs.ext.vt.edu/FST/fst-434/fst-434.html" style="padding: 10px 0">Virginia Tech Extension, FST-434</a>
+</span></div></div>
+</section>
+<section style="background: #FFFFFF; padding: clamp(56px, 8vw, 112px) max(20px, 6vw)">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(30px, 3.6vw, 46px)">
+<div><h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(36px, 5vw, 58px); line-height: 1.08; text-wrap: balance">Every color <span style="color: #B85A14">is a category.</span></h2><p style="margin: 16px 0 0; max-width: 720px; font-size: 19px; line-height: 1.5">Look for the color of the cover on our Instagram, and pick the note you need.</p></div>
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px"><li style="box-sizing: border-box; min-width: 0; min-height: clamp(150px, 21vw, 268px); padding: 22px 20px 24px; border-radius: 10px; background: #1C2B2F; color: #FFFFFF; display: flex; flex-direction: column"><span aria-hidden="true" style="width: 34px; height: 3px; background: #F4A259"></span><h3 style="margin: 18px 0 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: 27px; line-height: 1.12">Safe or Not</h3><p style="margin: auto 0 0; padding-top: 18px; font-size: 17px; line-height: 1.4">Is this okay for them?</p></li><li style="box-sizing: border-box; min-width: 0; min-height: clamp(150px, 21vw, 268px); padding: 22px 20px 24px; border-radius: 10px; background: #F4EFE7; color: #1C2B2F; display: flex; flex-direction: column"><span aria-hidden="true" style="width: 34px; height: 3px; background: #F4A259"></span><h3 style="margin: 18px 0 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: 27px; line-height: 1.12">Care Card</h3><p style="margin: auto 0 0; padding-top: 18px; font-size: 17px; line-height: 1.4">What do I do, step by step?</p></li><li style="box-sizing: border-box; min-width: 0; min-height: clamp(150px, 21vw, 268px); padding: 22px 20px 24px; border-radius: 10px; background: #1F7A8C; color: #FFFFFF; display: flex; flex-direction: column"><span aria-hidden="true" style="width: 34px; height: 3px; background: #F4A259"></span><h3 style="margin: 18px 0 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: 27px; line-height: 1.12">Read the Signs</h3><p style="margin: auto 0 0; padding-top: 18px; font-size: 17px; line-height: 1.4">What are they telling me?</p></li><li style="box-sizing: border-box; min-width: 0; min-height: clamp(150px, 21vw, 268px); padding: 22px 20px 24px; border-radius: 10px; background: #DCEBED; color: #1C2B2F; display: flex; flex-direction: column"><span aria-hidden="true" style="width: 34px; height: 3px; background: #1F7A8C"></span><h3 style="margin: 18px 0 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: 27px; line-height: 1.12">Buyer’s Checklist</h3><p style="margin: auto 0 0; padding-top: 18px; font-size: 17px; line-height: 1.4">Is it worth the money?</p></li><li style="box-sizing: border-box; min-width: 0; min-height: clamp(150px, 21vw, 268px); padding: 22px 20px 24px; border-radius: 10px; background: #FCE3CB; color: #1C2B2F; display: flex; flex-direction: column"><span aria-hidden="true" style="width: 34px; height: 3px; background: #1F7A8C"></span><h3 style="margin: 18px 0 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: 27px; line-height: 1.12">Money Talk</h3><p style="margin: auto 0 0; padding-top: 18px; font-size: 17px; line-height: 1.4">What are you really paying for?</p></li></ul>
+<div><a href="https://www.instagram.com/lazopet.co/" style="display: inline-flex; align-items: center; justify-content: center; min-height: 54px; box-sizing: border-box; padding: 0 24px; border-radius: 10px; font-size: 17px; font-weight: 600; text-decoration: none; min-height: 60px; padding: 0 30px; font-size: 19px; background: #1F7A8C; color: #FFFFFF"><span id="notes-link">Read the notes on Instagram</span></a></div>
+</div>
+</section>
+<section id="brands" style="background: #1C2B2F; color: #FFFFFF; padding: clamp(56px, 8vw, 112px) max(20px, 6vw)">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 40px 72px">
+<div style="flex: 1 1 420px; min-width: 0; max-width: 600px; display: flex; flex-direction: column; gap: 24px; align-items: flex-start"><h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(36px, 5vw, 58px); line-height: 1.08; text-wrap: balance">Sponsor <span style="color: #F4A259">a Lazo Note.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.55">For brands pet parents can feel good about. If that’s yours, tell us what you make.</p>
+<a href="mailto:partners@lazopet.co" style="display: inline-flex; align-items: center; justify-content: center; min-height: 54px; box-sizing: border-box; padding: 0 24px; border-radius: 10px; font-size: 17px; font-weight: 600; text-decoration: none; background: #F4A259; color: #3A2A1A">partners@lazopet.co</a></div>
+<div style="flex: 1 1 340px; min-width: 0; max-width: 460px">
+<div style="padding: 0 0 22px"><h3 style="margin: 0; font-size: 20px; font-weight: 600">Made in our style</h3><p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5">Your note answers a real question, like the ones above.</p></div>
+<div style="padding: 22px 0; border-top: 1px solid #5B6B70"><h3 style="margin: 0; font-size: 20px; font-weight: 600">Always labeled</h3><p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5">People can always tell when a note is paid.</p></div>
+<div style="padding: 22px 0 0; border-top: 1px solid #5B6B70"><h3 style="margin: 0; font-size: 20px; font-weight: 600">Easy to save</h3><p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5">Short, swipeable and useful long after the first look.</p></div>
+</div></div>
+</section>
+<section style="background: #DCEBED; padding: clamp(48px, 6vw, 72px) max(20px, 6vw) 0">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 36px 64px">
+<div style="flex: 1 1 380px; min-width: 0; max-width: 520px; padding-bottom: clamp(0px, 5vw, 64px)"><p style="margin: 0 0 12px; font-size: 16px; font-weight: 600; color: #17606E">The Lazo app. Coming soon.</p><h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(32px, 3.8vw, 44px); line-height: 1.1">Less pet-care chaos. <span style="color: #B0530F">More time being present.</span></h2><p style="margin: 16px 0 0; font-size: 18px; line-height: 1.55">Their records, meds and reminders, in one calm place.</p><div style="margin-top: 26px">
+<form id="waitlist" novalidate style="display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 480px">
+<label for="email-app" style="font-size: 16px; font-weight: 500; color: #1C2B2F">Be the first to try it</label>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<input id="email-app" type="email" name="email" required autocomplete="email" placeholder="Your email" style="flex: 1 1 220px; min-width: 0; height: 54px; box-sizing: border-box; padding: 0 16px; border: 1px solid #7C898B; border-radius: 10px; background: #FFFFFF; color: #1C2B2F; font: 400 17px Inter, system-ui, sans-serif">
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px">
+<button type="submit" style="flex: 1 0 auto; height: 54px; padding: 0 24px; border: 0; border-radius: 10px; background: #F4A259; color: #3A2A1A; font: 600 17px Inter, system-ui, sans-serif; cursor: pointer">Join the list</button>
+</div>
+<p style="margin: 0; font-size: 15px; color: #1C2B2F">We’ll only email you about the Lazo app. <a href="/privacy">Privacy</a></p>
+<p id="waitlist-error" role="alert" style="margin: 0; font-size: 15px; font-weight: 500; color: #A3271D"></p>
+</form>
+
+
+<div id="waitlist-done" role="status" tabindex="-1" hidden style="max-width: 440px; padding: 20px 22px; border-radius: 14px; background: #FFFFFF; color: #1C2B2F">
+<p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; font-size: 26px; line-height: 1.2">You’re on the list.</p>
+<p style="margin: 6px 0 0; font-size: 16px; line-height: 1.5">We’ll email you when it’s your turn to try Lazo.</p>
+</div>
+</div></div>
+<div aria-hidden="true" style="flex: 0 1 326px; min-width: 0; height: 400px; overflow: hidden"><div style="flex: 0 1 326px; min-width: 0; display: flex; flex-direction: column; gap: 12px; align-items: center">
+<div style="width: 100%; max-width: 326px; box-sizing: border-box; padding: 10px; border-radius: 46px; background: #1C2B2F">
+<div style="box-sizing: border-box; padding: 30px 16px 26px; border-radius: 37px; background: #F4EFE7; color: #1C2B2F; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><div><p style="margin: 0; font-size: 11px; letter-spacing: 0.06em; color: #5F6B6E">WEDNESDAY, JANUARY 6</p><p style="margin: 3px 0 0; font-size: 23px; font-weight: 500">Good morning, Sam</p></div><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #1F7A8C; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 500">S</span></div>
+<div style="display: flex; align-items: center; gap: 9px; padding: 13px 14px; border-radius: 10px; background: #C1463C; color: #FFFFFF; font-size: 14px"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 10-13h-7l0-7Z"></path></svg><span style="flex: 1; font-weight: 500">Emergency Card</span><span style="font-size: 12px">Quick access ›</span></div>
+<div><p style="margin: 0 0 8px; font-size: 11px; font-weight: 500; letter-spacing: 0.06em; color: #5F6B6E">YOUR PETS</p><div style="display: flex; gap: 18px"><div style="display: flex; flex-direction: column; align-items: center; gap: 5px"><div style="position: relative; width: 68px; height: 68px"><img src="/assets/home/luna.webp" alt="" style="display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover"><span style="position: absolute; right: 0; top: 0; width: 13px; height: 13px; border-radius: 50%; background: #E0A22B; border: 2px solid #F4EFE7"></span></div><span style="font-size: 13px; font-weight: 500">Luna</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 5px"><div style="position: relative; width: 68px; height: 68px"><img src="/assets/home/milo.webp" alt="" style="display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover"></div><span style="font-size: 13px; font-weight: 500">Milo</span></div></div></div>
+<div><p style="margin: 0 0 8px; font-size: 11px; font-weight: 500; letter-spacing: 0.06em; color: #5F6B6E">NEEDS ATTENTION</p><div style="display: flex; align-items: center; gap: 9px; padding: 13px 12px; border-radius: 10px; background: #FFFFFF; font-size: 14px"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #E0A22B"></span><span><span style="font-weight: 500">Luna:</span> Rabies expires in 12 days</span></div></div>
+<div><p style="margin: 0 0 8px; font-size: 11px; font-weight: 500; letter-spacing: 0.06em; color: #5F6B6E">UPCOMING EVENTS</p><div style="display: flex; flex-direction: column; gap: 8px"><div style="display: flex; align-items: center; gap: 11px; padding: 11px 12px; border-radius: 10px; background: #FFFFFF"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #EDEBFB; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6C5CE0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 20.5 20.5 10.5a4.95 4.95 0 0 0-7-7L3.5 13.5a4.95 4.95 0 0 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg></span><div><p style="margin: 0; font-size: 14px; font-weight: 500">Refill allergy tablets</p><p style="margin: 2px 0 0; font-size: 12px; color: #5F6B6E">Milo · Friday</p></div></div><div style="display: flex; align-items: center; gap: 11px; padding: 11px 12px; border-radius: 10px; background: #FFFFFF"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #E5EDF5; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2D6FB3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></span><div><p style="margin: 0; font-size: 14px; font-weight: 500">Annual exam</p><p style="margin: 2px 0 0; font-size: 12px; color: #5F6B6E">Luna · January 14</p></div></div></div></div>
+</div></div>
+<p style="margin: 0; font-size: 14px; color: #1C2B2F">Sample pets shown</p>
+</div></div>
+</div>
+</section>
+<footer style="background: #F4EFE7; padding: 32px max(20px, 6vw)">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; font-size: 16px"><img src="/assets/home/wordmark-teal.webp" alt="Lazo" style="width: 84px; height: auto"><div style="display: flex; flex-wrap: wrap; gap: 0 28px"><a href="https://www.instagram.com/lazopet.co/" style="padding: 12px 0">@lazopet.co</a><a href="mailto:notes@lazopet.co" style="padding: 12px 0">Spot a mistake? Tell us</a><a href="/privacy" style="padding: 12px 0">Privacy</a></div></div>
+</footer>
+</div>
+<script src="/assets/home/home.js"></script>
+</body>
+</html>
