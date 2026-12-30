@@ -1,0 +1,8 @@
+{
+  // The deploy command in Cloudflare is `npx wrangler deploy --assets dist --name lazo-share ...`.
+  // Wrangler runs build.sh first, so what gets published is decided there, in this repo.
+  "name": "lazo-share",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "dist" },
+  "build": { "command": "sh build.sh" }
+}
